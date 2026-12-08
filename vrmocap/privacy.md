@@ -13,7 +13,7 @@ permalink: /vrmocap/privacy/
 
 制定日: 2026年12月7日（最終更新: 2026年12月8日）
 
-Fumitoshi Sugino（以下「開発者」）は、iPhone アプリ「VRMocap」（以下「本アプリ」）での利用者の情報の扱いを、次のとおり定めます。
+iPhone アプリ「VRMocap」（以下「本アプリ」）の開発者（以下「開発者」）は、本アプリでの利用者の情報の扱いを、次のとおり定めます。
 
 ### 1. 本アプリが端末の中だけで扱うもの
 
@@ -80,7 +80,6 @@ Fumitoshi Sugino（以下「開発者」）は、iPhone アプリ「VRMocap」�
 
 ### 10. お問い合わせ
 
-開発者: Fumitoshi Sugino
 メール: <fractal.tart@gmail.com>
 
 ---
@@ -89,7 +88,7 @@ Fumitoshi Sugino（以下「開発者」）は、iPhone アプリ「VRMocap」�
 
 Effective date: December 7, 2026 (Last updated: December 8, 2026)
 
-This policy explains how Fumitoshi Sugino ("the developer") handles information in the iPhone app "VRMocap" ("the app").
+This policy explains how the developer ("the developer") of the iPhone app "VRMocap" ("the app") handles information in the app.
 
 ### 1. What stays on your device
 
@@ -156,5 +155,4 @@ If this policy changes, this page will be updated along with the date above. Sig
 
 ### 10. Contact
 
-Developer: Fumitoshi Sugino
 Email: <fractal.tart@gmail.com>
