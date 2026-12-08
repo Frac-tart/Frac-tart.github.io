@@ -34,7 +34,7 @@ AI 要約機能は、**iOS 26 以降かつ Apple Intelligence に対応した iP
 一覧画面でメモを右にスワイプすると、ロック／ロック解除を切り替えられます。ロックしたメモは誤って削除できないよう保護され、スワイプ削除・絞り込み中の一括削除・設定の「ロックしていないメモをすべて削除」の対象から外れます。なお、「ロックしていないメモをすべて削除」は、実行前に Face ID・Touch ID またはパスコードによる本人確認が必要です。
 
 **無料版・有料版（買い切り）・3 日間無料トライアルの違いは？**
-- **無料版**: メモを 5 件まで保存できます。撮影・保存時に広告は出ません。メモを再生するときに広告が表示されます（1 回表示されると 5 分間は表示されません）。
+- **無料版**: メモを 5 件まで保存できます。撮影・保存時に広告は出ません。メモを開くときに広告が表示されます（1 回表示されると 5 分間は表示されません）。
 - **有料版（買い切り）**: 一度の購入でずっと使えます。メモ数の上限なし・広告なし・ロック画面やアクションボタンからのすぐ録画が解放されます。
 - **3 日間無料トライアル**: 有料版のすべての機能を 3 日間お試しいただけます。3 日たつと自動で無料版に戻り、料金は一切かかりません。解約の手続きも不要です（1 つの Apple アカウントにつき 1 回限りで、アプリを再インストールしても期間は延びません）。
 
@@ -90,7 +90,7 @@ This feature is available with the one-time Premium purchase or during the 3-day
 Swipe a memo to the right in the Memos list to lock or unlock it. Locked memos are protected from accidental deletion—they are skipped by swipe-delete, filtered bulk-delete, and "Delete All Unlocked Memos" in Settings. Deleting all unlocked memos in Settings requires Face ID, Touch ID, or your device passcode.
 
 **What is the difference between Free, Premium, and the 3-day free trial?**
-- **Free version**: Store up to 5 memos. No ads when recording or saving; an ad is shown before playing a memo (at most once every 5 minutes).
+- **Free version**: Store up to 5 memos. No ads when recording or saving; an ad is shown when you open a memo (at most once every 5 minutes).
 - **Premium (one-time purchase)**: Pay once to unlock unlimited memos, no ads, and instant recording from the Lock Screen, Control Center, and Action button.
 - **3-day free trial**: Try all Premium features for 3 days at no charge. After 3 days, the app automatically returns to the free version—no billing and nothing to cancel. (Limited to once per Apple Account; reinstalling does not extend the trial.)
 
