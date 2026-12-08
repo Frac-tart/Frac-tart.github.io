@@ -39,7 +39,7 @@ iPhone アプリ「Stiv」（以下「本アプリ」）の開発者（以下「
 
 ### 3. 広告（Google AdMob）
 
-無料版では、メモを再生する際に Google LLC の広告サービス「Google AdMob」の広告を表示します（作成・保存時には広告を表示しません）。広告の表示と効果の測定のため、Google Mobile Ads SDK と User Messaging Platform（UMP）SDK が、端末から Google に次の情報を送ることがあります（Google の説明: https://developers.google.com/admob/ios/privacy/data-disclosure ）。
+無料版では、メモを開く際に Google LLC の広告サービス「Google AdMob」の広告を表示します（作成・保存時には広告を表示しません）。広告の表示と効果の測定のため、Google Mobile Ads SDK と User Messaging Platform（UMP）SDK が、端末から Google に次の情報を送ることがあります（Google の説明: https://developers.google.com/admob/ios/privacy/data-disclosure ）。
 
 - 端末の広告識別子（IDFA。追跡を許可した場合）、アプリや開発者ごとの端末の識別子
 - IP アドレスから推定するおおよその位置
@@ -125,7 +125,7 @@ When you import a video from your photo library, the app uses the iOS picker and
 
 ### 3. Ads (Google AdMob)
 
-In the free version, the app shows ads from Google AdMob (a service of Google LLC) when you play a memo (no ads are shown when recording or saving). To display and measure ads, the Google Mobile Ads SDK and the User Messaging Platform (UMP) SDK may send the following information from your device to Google (Google's disclosure: https://developers.google.com/admob/ios/privacy/data-disclosure):
+In the free version, the app shows ads from Google AdMob (a service of Google LLC) when you open a memo (no ads are shown when recording or saving). To display and measure ads, the Google Mobile Ads SDK and the User Messaging Platform (UMP) SDK may send the following information from your device to Google (Google's disclosure: https://developers.google.com/admob/ios/privacy/data-disclosure):
 
 - The device's advertising identifier (IDFA, if you allow tracking) and app- or developer-scoped device identifiers
 - Approximate location inferred from your IP address
