@@ -6,3 +6,5 @@ title: Frac-tart
 
 - [VRMocap](./vrmocap/)
 - [Stiv](./stiv/)
+- [MealLens](./meallens/)
+- [enDever](./endever/)
