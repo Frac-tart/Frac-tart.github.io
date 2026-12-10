@@ -300,3 +300,9 @@ footer .copy { width: 100%; color: var(--muted); margin: 0; }
   .is-soon { flex-wrap: wrap; justify-content: center; row-gap: 2px; padding-top: 8px; padding-bottom: 8px; }
   .is-soon .soon { flex-basis: 100%; text-align: center; }
 }
+
+/* 料金表: 行の見出しの列の幅を保つ（PC） */
+@media (min-width: 721px) { .plans tbody th[scope="row"] { width: 42%; } }
+/* 料金表のボタンは「準備中」を下の行に出して、列の幅を押し広げない */
+.plans .is-soon { flex-wrap: wrap; justify-content: center; row-gap: 2px; padding-top: 8px; padding-bottom: 8px; }
+.plans .is-soon .soon { flex-basis: 100%; text-align: center; }
