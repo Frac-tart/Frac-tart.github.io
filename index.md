@@ -8,4 +8,4 @@ title: Frac-tart
 - [Stiv](./stiv/)
 - [MealLens](./meallens/)
 - [enDever](./endever/)
-- [Bonsai](./bonsai/)
+- [Bonsai](https://bonsai-mind.app/)
