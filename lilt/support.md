@@ -21,6 +21,10 @@ Lilt（リルト）は、曲を耳で覚えて練習するための iPhone ア�
 - **ファイル**: 「ファイル」アプリ（iPhone 内・iCloud Drive・Google ドライブなど）から音声や動画を取り込みます。取り込んだファイルは端末内のアプリ領域に保存されます。
 - **写真**: 「写真」アプリから動画を取り込みます。選んだ動画だけがアプリに渡り、端末内に保存されます。
 
+**音楽や動画を公開している方へ: Lilt で再生すると、再生数は反映されますか？**
+Lilt は音楽や動画をダウンロード・保存するアプリではありません。YouTube・YouTube Music の動画は公式の埋め込みプレイヤーで、Apple Music の曲は iPhone のミュージックの再生機能で、元のサービスから再生します。そのため、Lilt での再生も通常の再生と同じく、各サービスの基準で再生数などに反映されます（数え方は各サービスが決めています）。
+「ファイル」「写真」から取り込んだ音声・動画は、利用者が自分で用意したファイルを端末の中で再生するもので、配信サービスの再生数には関係しません。
+
 **動画を取り込むと、映像も再生されますか？**
 はい。「ファイル」や「写真」から取り込んだ動画は、音声と映像の両方を端末内に保存します。練習画面では、音の高さを変えずに速度を 1〜200% の範囲で調整しながら、映像も合わせて再生できます。
 
@@ -78,6 +82,10 @@ Choose from four sources on the home screen:
 - **YouTube & YouTube Music**: Paste a video or song link copied with Share to practice inside the official embedded player.
 - **Files**: Import audio or video files from the Files app (On My iPhone, iCloud Drive, Google Drive, and other providers). Imported files are copied into Lilt on your device.
 - **Photos**: Import a video from the Photos app. Only the video you choose is passed to Lilt and stored on your device.
+
+**For artists and creators: do plays in Lilt count toward my views and play counts?**
+Lilt does not download or save music or videos. YouTube and YouTube Music videos play in the official embedded player, and Apple Music songs play through the iPhone's Music playback, from the original service. Plays in Lilt are treated like any other play and count toward views and play counts under each service's own rules.
+Audio and video imported from Files or Photos are the user's own files played on the device, and have no effect on any streaming service's counts.
 
 **Do imported videos play with video as well as audio?**
 Yes. Videos imported from Files or Photos store both audio and video on your device. You can watch the video in sync while adjusting playback speed from 1% to 200% without changing the pitch.
