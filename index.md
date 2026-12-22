@@ -9,4 +9,4 @@ title: Frac-tart
 - [MealLens](./meallens/)
 - [enDever](./endever/)
 - [Lilt](./lilt/)
-- [Bonsai](https://bonsai-mind.app/)
+- [Bonsai-mind](https://bonsai-mind.app/)
