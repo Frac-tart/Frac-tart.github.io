@@ -10,7 +10,7 @@ title: "Lilt Privacy Policy"
 
 ## 日本語
 
-施行日: 2026年12月21日
+施行日: 2026年12月21日（改定日: 2026年12月26日）
 
 iPhone アプリ「Lilt」（以下「本アプリ」）の開発者である Frac-tart（以下「開発者」）は、本アプリでの利用者の情報の扱いを、次のとおり定めます。
 
@@ -84,11 +84,12 @@ iPhone アプリ「Lilt」（以下「本アプリ」）の開発者である Fr
 
 ### 9. 外部への送信について
 
-本アプリから外部に送られる情報は、次の 3 つに限られます。開発者のサーバーへの送信はありません。
+本アプリから外部に送られる情報は、次の 4 つに限られます。開発者のサーバーへの送信はありません。
 
 - 無料版での Google LLC への送信（上の 4。目的: 広告の表示・効果の測定・不正の防止・不具合の調査）
 - 利用者が YouTube・YouTube Music の動画を開く、またはログインするときの Google / YouTube への通信（上の 3）
 - 利用者が Apple Music のライブラリから曲を選ぶときの Apple のサービスへの通信（上の 3）
+- 新しいバージョンの有無を確かめるための GitHub, Inc.（GitHub Pages）への通信（バージョン 1.0.1 以降）。公開されている設定ファイルを読み込むだけで、本アプリから利用者の情報は送りません。通信に伴い、IP アドレスなどが GitHub に記録される場合があります
 
 ### 10. このポリシーの変更
 
@@ -103,7 +104,7 @@ iPhone アプリ「Lilt」（以下「本アプリ」）の開発者である Fr
 
 ## English
 
-Effective date: December 21, 2026
+Effective date: December 21, 2026 (revised December 26, 2026)
 
 This policy explains how Frac-tart ("the developer") of the iPhone app "Lilt" ("the app") handles information in the app.
 
@@ -181,6 +182,7 @@ The only information sent outside the app is:
 
 - Ad data sent to Google LLC in the free version (section 4, for serving and measuring ads, preventing fraud, and diagnostics)
 - Connections to Google / YouTube when you sign in to YouTube or open a YouTube / YouTube Music link (section 3)
+- Connections to GitHub, Inc. (GitHub Pages) to check whether a new version is available (version 1.0.1 and later). The app only reads a public settings file and does not send your information; GitHub may log connection data such as your IP address
 - Connections to Apple services when you use tracks from your Apple Music library (section 3)
 
 Nothing is sent to developer servers.
