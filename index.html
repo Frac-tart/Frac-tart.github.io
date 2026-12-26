@@ -591,6 +591,52 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
 .visit-link + .store-link { margin-inline-start: 0.75rem; vertical-align: middle; }
 .visit-link:has(+ .store-link) { min-block-size: 50px; margin-top: 1rem; vertical-align: middle; }
 
+.media { min-inline-size: 0; }
+.film {
+  display: block;
+  inline-size: 100%;
+  block-size: auto;
+  aspect-ratio: 16 / 9;
+  margin-block-end: clamp(0.375rem, 1.15vw, 0.875rem);
+  border: 1px solid var(--groove);
+  border-radius: 3px;
+  background: #000;
+}
+.device-nav { display: flex; gap: 0.5rem; margin-block-end: 0.75rem; }
+.device-nav button {
+  min-block-size: 2.75rem;
+  padding-inline: 0.875rem;
+  border: 1px solid var(--groove);
+  background: #0f100e99;
+  color: var(--dust);
+  font: inherit;
+  font-size: 0.8125rem;
+  cursor: pointer;
+}
+.device-nav button[aria-pressed="true"] { border-color: var(--paper); color: var(--paper); }
+.gallery-row {
+  --shot-height: clamp(20rem, 36vw, 32rem);
+  display: flex;
+  position: relative;
+  margin-inline-end: calc(-1 * var(--rail));
+  padding-inline-end: var(--rail);
+  padding-block-end: 0.75rem;
+  overflow-x: auto;
+  overscroll-behavior-x: contain;
+  scroll-snap-type: x proximity;
+  scrollbar-width: thin;
+  scrollbar-color: var(--dust) transparent;
+}
+.gallery-row button { flex: none; scroll-snap-align: start; }
+.gallery.gallery-row img { inline-size: auto; block-size: var(--shot-height); max-inline-size: none; aspect-ratio: auto; }
+@media (max-width: 630px) { .gallery-row { --shot-height: 21rem; } }
+/* On wide screens, fit a whole iPad or Mac screen in view. */
+@media (min-width: 631px) {
+  .gallery-row { align-items: center; }
+  .gallery-row button { max-inline-size: calc(100% - var(--rail)); }
+  .gallery.gallery-row img { max-inline-size: 100%; object-fit: contain; block-size: auto; max-block-size: var(--shot-height); }
+}
+
 </style>
 </head>
 <body>
@@ -666,7 +712,11 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
         <h4 class="feature-heading" data-ui="features">Features</h4>
         <ul class="features" role="list"></ul>
       </div>
-      <div class="gallery" role="group"></div>
+      <div class="media">
+        <video class="film" controls playsinline preload="none" width="1280" height="720"></video>
+        <div class="device-nav mono" role="group"></div>
+        <div class="gallery" role="group"></div>
+      </div>
     </article>
   </template>
 
@@ -678,7 +728,7 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
   </dialog>
 
   <script id="catalog-data" type="application/json">
-{"label":"Frac-tart","x":"https://x.com/Frac_tart","ui":{"lang":"en","title":"Frac-tart Discography","lead":"Apps I built because I wanted them. Only the finished ones are here.","releases":"Releases","notes":"Liner notes","features":"Features","platform":"Platform","year":"Year","availability":"Availability","out":"Out now","soon":"Coming soon","soon_store":"Coming soon to the App Store","visit":"Visit {name}","back":"Back to releases","skip":"Skip to releases","photo":"Photograph","close":"Close","enlarge":"Enlarge {title}","switch_label":"日本語","badge":"discography/apps/app-store-badge.svg","badge_alt":"Download on the App Store","store_link":"{name} on the App Store","home":"Frac-tart, top of page","nav":"Main","social":"Frac-tart on X","gallery":"{name} screenshots","screenshot":"{name} screenshot {number}","support":"Privacy & support"},"releases":[{"cat":"FT-001","name":"Bonsai-mind","format":"LP","platform":"macOS · Windows · Web","year":"2026","status":"Out now","color":"#5DB3A0","icon":"discography/apps/bonsai-icon.png","link":"https://bonsai-mind.app/","tagline":"A mind map that remembers how you got there.","about":"Ideas grow as branches on a dotted canvas. Every save goes into the history, so you can trace the order you actually thought in. Claude Code and Codex can open the same map, which is the real reason I built it.","tracks":["Endless dot-grid canvas","Every save kept in history","Claude Code and Codex edit the same map (MCP)","Export a zip and hand it to any AI chat","Highlight the branches that matter"],"shots":["discography/apps/bonsai-hero-900.jpg","discography/apps/bonsai-agents-1000.jpg","discography/apps/bonsai-history-720.jpg"]},{"cat":"FT-002","name":"MealLens","format":"7\"","platform":"iPhone","year":"2026","status":"Coming soon","color":"#14C39A","icon":"discography/apps/meallens-icon.png","link":null,"tagline":"Photograph lunch. Get a rough count.","about":"MealLens looks at a meal photo and estimates each dish: amount, calories, protein, fat, carbs. Fix whatever it got wrong, then log it. There is no server of mine in the middle. You pick Anthropic, OpenAI or Gemini and use your own key.","tracks":["Per-dish estimates from one photo","Correct it before you save","Daily target and what's left","Writes to Apple Health, reads steps and weight","Your AI, your key, no middleman"],"shots":["discography/apps/meallens-01.jpg","discography/apps/meallens-02.jpg","discography/apps/meallens-03.jpg"],"support":"https://frac-tart.github.io/meallens/"},{"cat":"FT-003","name":"enDever","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#FFA645","icon":"discography/apps/endever-icon.png","link":null,"tagline":"Your private web apps, on your iPhone, unpublished.","about":"I had a pile of small web apps on my Mac and no wish to rent a server just to open them on my phone. enDever pulls them from private GitHub repos and runs them on the iPhone itself. Once fetched, they work offline.","tracks":["Pulls from private GitHub repos","Works offline once fetched","Changed it on the Mac? Tap Update","Separate storage per app","Holds the API keys you can't commit"],"shots":["discography/apps/endever-01.jpg","discography/apps/endever-02.jpg","discography/apps/endever-03.jpg"],"appStore":"https://apps.apple.com/app/id6845114798","support":"https://frac-tart.github.io/endever/"},{"cat":"FT-004","name":"VRMocap","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#9B5CF0","icon":"discography/apps/vrmocap-icon.png","link":null,"tagline":"Give it a dance video. Your VRM does the dance.","about":"I'd already made a VRM dance on my Mac mini and wanted the same thing from just a phone. Pick a video and VRMocap reads the body, fingers and face on the device, then moves your avatar to match. The video never leaves the phone.","tracks":["Body, fingers and face, tracked on-device","VRM 0.x or 1.0","Side by side with the original","Exports with the original audio"],"shots":["discography/apps/vrmocap-01.jpg","discography/apps/vrmocap-02.jpg","discography/apps/vrmocap-03.jpg"],"appStore":"https://apps.apple.com/app/id6844309226","support":"https://frac-tart.github.io/vrmocap/"},{"cat":"FT-005","name":"Stiv","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#1F5FD1","icon":"discography/apps/stiv-icon.png","link":null,"tagline":"Talk to your camera. Find it later.","about":"A rebuild of an older app of mine, new name and all. When typing a note feels like too much, record a quick video and talk. Stiv writes down what you said, adds a summary, and lets you find it later by word, place or date.","tracks":["Record and talk. That's the note","Transcribed and summarized","Search by word, place or date","See where you recorded, on a map","Sort with tags"],"shots":["discography/apps/stiv-01.jpg","discography/apps/stiv-02.jpg","discography/apps/stiv-03.jpg"],"appStore":"https://apps.apple.com/app/id6844554364","support":"https://frac-tart.github.io/stiv/"},{"cat":"FT-006","name":"Lilt","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#F28C28","icon":"discography/apps/lilt-icon.png","link":null,"tagline":"Loop the hard bit. Slow it down.","about":"Lilt is for learning tunes by ear. Mark where the phrase starts and ends, drop the speed, and let it repeat. The pitch stays where it was. The name comes from lilting, the Irish way of passing tunes on by singing them.","tracks":["A–B loops in 0.01-second steps","Slower or faster, same pitch","Apple Music, YouTube, Files and Photos","A short gap before each repeat"],"shots":["discography/apps/lilt-01.jpg","discography/apps/lilt-02.jpg","discography/apps/lilt-03.jpg"],"appStore":"https://apps.apple.com/app/id6850059095","support":"https://frac-tart.github.io/lilt/"},{"cat":"FT-007","name":"MyNAS","format":"7\"","platform":"iPhone · iPad · Mac","year":"2026","status":"Out now","color":"#1F5FA8","icon":"discography/apps/mynas-icon.png","link":"https://frac-tart.github.io/mynas/","tagline":"Swipe through the photos on your NAS.","about":"MyNAS connects to the NAS at home and shows your photos one at a time. Swipe right to keep, left to mark for deletion. Nothing is deleted until you check the list at the end. Away from home it connects through Tailscale. The app is in Japanese.","tracks":["Swipe to keep or mark for deletion","RAW files go with their JPEG","Works away from home through Tailscale","Interrupted transfers pick up where they stopped","On the Mac, Claude Code and Codex can tidy the NAS (MCP)"],"shots":["discography/apps/mynas-01.jpg","discography/apps/mynas-02.jpg","discography/apps/mynas-03.jpg"],"appStore":"https://apps.apple.com/app/id6850554796"}],"backgrounds":{"hero":{"src":"discography/bg/hero.jpg","camera":"Canon EOS Kiss X7i"},"ft-001":{"src":"discography/bg/bonsai.jpg","camera":"X100VI"},"ft-002":{"src":"discography/bg/meallens.jpg","camera":"ILCE-7CM2"},"ft-003":{"src":"discography/bg/endever.jpg","camera":"Canon EOS 6D"},"ft-004":{"src":"discography/bg/vrmocap.jpg","camera":"Canon EOS 6D"},"ft-005":{"src":"discography/bg/stiv.jpg","camera":"Canon EOS 6D"},"ft-006":{"src":"discography/bg/bonsai.jpg","camera":"X100VI"},"ft-007":{"src":"discography/bg/meallens.jpg","camera":"ILCE-7CM2"},"outro":{"src":"discography/bg/outro.jpg","camera":"Canon EOS 6D"}}}
+{"label":"Frac-tart","x":"https://x.com/Frac_tart","ui":{"lang":"en","title":"Frac-tart Discography","lead":"Apps I built because I wanted them. Only the finished ones are here.","releases":"Releases","notes":"Liner notes","features":"Features","platform":"Platform","year":"Year","availability":"Availability","out":"Out now","soon":"Coming soon","soon_store":"Coming soon to the App Store","visit":"Visit {name}","back":"Back to releases","skip":"Skip to releases","photo":"Photograph","close":"Close","enlarge":"Enlarge {title}","switch_label":"日本語","badge":"discography/apps/app-store-badge.svg","badge_alt":"Download on the App Store","store_link":"{name} on the App Store","home":"Frac-tart, top of page","nav":"Main","social":"Frac-tart on X","gallery":"{name} screenshots","screenshot":"{name} screenshot {number}","support":"Privacy & support","film":"{name} film"},"releases":[{"cat":"FT-001","name":"Bonsai-mind","format":"LP","platform":"macOS · Windows · Web","year":"2026","status":"Out now","color":"#5DB3A0","icon":"discography/apps/bonsai-icon.png","link":"https://bonsai-mind.app/","tagline":"A mind map that remembers how you got there.","about":"Ideas grow as branches on a dotted canvas. Every save goes into the history, so you can trace the order you actually thought in. Claude Code and Codex can open the same map, which is the real reason I built it.","tracks":["Endless dot-grid canvas","Every save kept in history","Claude Code and Codex edit the same map (MCP)","Export a zip and hand it to any AI chat","Highlight the branches that matter"],"shots":["discography/apps/bonsai-hero-900.jpg","discography/apps/bonsai-agents-1000.jpg","discography/apps/bonsai-history-720.jpg"],"video":{"poster":"discography/video/pv-en-poster.jpg","av1":"discography/video/pv-en-intro-av1.mp4","h264":"discography/video/pv-en-720.mp4"}},{"cat":"FT-007","name":"MyNAS","format":"7\"","platform":"iPhone · iPad · Mac","year":"2026","status":"Out now","color":"#1F5FA8","icon":"discography/apps/mynas-icon.png","link":"https://frac-tart.github.io/mynas/","tagline":"Swipe through the photos on your NAS.","about":"MyNAS connects to the NAS at home and shows your photos one at a time. Swipe right to keep, left to mark for deletion. Nothing is deleted until you check the list at the end. Away from home it connects through Tailscale. The app is in Japanese.","tracks":["Swipe to keep or mark for deletion","RAW files go with their JPEG","Works away from home through Tailscale","Interrupted transfers pick up where they stopped","On the Mac, Claude Code and Codex can tidy the NAS (MCP)"],"shots":["discography/apps/mynas-01.jpg","discography/apps/mynas-02.jpg","discography/apps/mynas-03.jpg","discography/apps/mynas-ipad-photos.jpg","discography/apps/mynas-ipad-cull.jpg","discography/apps/mynas-ipad-review.jpg","discography/apps/mynas-mac-photos.jpg","discography/apps/mynas-mac-viewer.jpg","discography/apps/mynas-mac-ai.jpg"],"appStore":"https://apps.apple.com/app/id6850554796","devices":[["iPhone",0],["iPad",3],["Mac",6]],"linkLabel":"Get it for Mac"},{"cat":"FT-006","name":"Lilt","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#F28C28","icon":"discography/apps/lilt-icon.png","link":null,"tagline":"Loop the hard bit. Slow it down.","about":"Lilt is for learning tunes by ear. Mark where the phrase starts and ends, drop the speed, and let it repeat. The pitch stays where it was. The name comes from lilting, the Irish way of passing tunes on by singing them.","tracks":["A–B loops in 0.01-second steps","Slower or faster, same pitch","Apple Music, YouTube, Files and Photos","A short gap before each repeat"],"shots":["discography/apps/lilt-01.jpg","discography/apps/lilt-02.jpg","discography/apps/lilt-03.jpg"],"appStore":"https://apps.apple.com/app/id6850059095","support":"https://frac-tart.github.io/lilt/"},{"cat":"FT-003","name":"enDever","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#FFA645","icon":"discography/apps/endever-icon.png","link":null,"tagline":"Your private web apps, on your iPhone, unpublished.","about":"I had a pile of small web apps on my Mac and no wish to rent a server just to open them on my phone. enDever pulls them from private GitHub repos and runs them on the iPhone itself. Once fetched, they work offline.","tracks":["Pulls from private GitHub repos","Works offline once fetched","Changed it on the Mac? Tap Update","Separate storage per app","Holds the API keys you can't commit"],"shots":["discography/apps/endever-01.jpg","discography/apps/endever-02.jpg","discography/apps/endever-03.jpg"],"appStore":"https://apps.apple.com/app/id6845114798","support":"https://frac-tart.github.io/endever/"},{"cat":"FT-005","name":"Stiv","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#1F5FD1","icon":"discography/apps/stiv-icon.png","link":null,"tagline":"Talk to your camera. Find it later.","about":"A rebuild of an older app of mine, new name and all. When typing a note feels like too much, record a quick video and talk. Stiv writes down what you said, adds a summary, and lets you find it later by word, place or date.","tracks":["Record and talk. That's the note","Transcribed and summarized","Search by word, place or date","See where you recorded, on a map","Sort with tags"],"shots":["discography/apps/stiv-01.jpg","discography/apps/stiv-02.jpg","discography/apps/stiv-03.jpg"],"appStore":"https://apps.apple.com/app/id6844554364","support":"https://frac-tart.github.io/stiv/"},{"cat":"FT-004","name":"VRMocap","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#9B5CF0","icon":"discography/apps/vrmocap-icon.png","link":null,"tagline":"Give it a dance video. Your VRM does the dance.","about":"I'd already made a VRM dance on my Mac mini and wanted the same thing from just a phone. Pick a video and VRMocap reads the body, fingers and face on the device, then moves your avatar to match. The video never leaves the phone.","tracks":["Body, fingers and face, tracked on-device","VRM 0.x or 1.0","Side by side with the original","Exports with the original audio"],"shots":["discography/apps/vrmocap-01.jpg","discography/apps/vrmocap-02.jpg","discography/apps/vrmocap-03.jpg"],"appStore":"https://apps.apple.com/app/id6844309226","support":"https://frac-tart.github.io/vrmocap/"},{"cat":"FT-002","name":"MealLens","format":"7\"","platform":"iPhone","year":"2026","status":"Coming soon","color":"#14C39A","icon":"discography/apps/meallens-icon.png","link":null,"tagline":"Photograph lunch. Get a rough count.","about":"MealLens looks at a meal photo and estimates each dish: amount, calories, protein, fat, carbs. Fix whatever it got wrong, then log it. There is no server of mine in the middle. You pick Anthropic, OpenAI or Gemini and use your own key.","tracks":["Per-dish estimates from one photo","Correct it before you save","Daily target and what's left","Writes to Apple Health, reads steps and weight","Your AI, your key, no middleman"],"shots":["discography/apps/meallens-01.jpg","discography/apps/meallens-02.jpg","discography/apps/meallens-03.jpg"],"support":"https://frac-tart.github.io/meallens/"}],"backgrounds":{"hero":{"src":"discography/bg/hero.jpg","camera":"Canon EOS Kiss X7i"},"ft-001":{"src":"discography/bg/bonsai.jpg","camera":"X100VI"},"ft-007":{"src":"discography/bg/meallens.jpg","camera":"ILCE-7CM2"},"ft-006":{"src":"discography/bg/bonsai.jpg","camera":"X100VI"},"ft-003":{"src":"discography/bg/endever.jpg","camera":"Canon EOS 6D"},"ft-005":{"src":"discography/bg/stiv.jpg","camera":"Canon EOS 6D"},"ft-004":{"src":"discography/bg/vrmocap.jpg","camera":"Canon EOS 6D"},"ft-002":{"src":"discography/bg/meallens.jpg","camera":"ILCE-7CM2"},"outro":{"src":"discography/bg/outro.jpg","camera":"Canon EOS 6D"}}}
   </script>
   <script>
 "use strict";
@@ -767,6 +817,58 @@ function makeScreenshot(src, name, index) {
   return button;
 }
 
+function setUpFilm(film, release) {
+  if (!release.video) {
+    film.remove();
+    return;
+  }
+  film.poster = release.video.poster;
+  film.setAttribute("aria-label", formatMessage(ui.film, { name: release.name }));
+  for (const [src, type] of [
+    [release.video.av1, 'video/mp4; codecs="av01.0.08M.10, mp4a.40.2"'],
+    [release.video.h264, "video/mp4"],
+  ]) {
+    const source = document.createElement("source");
+    source.src = src;
+    source.type = type;
+    film.append(source);
+  }
+}
+
+// Screens for several devices sit in one row that scrolls sideways.
+function setUpDevices(nav, gallery, release) {
+  if (!release.devices) {
+    nav.remove();
+    return;
+  }
+  gallery.classList.add("gallery-row");
+  gallery.tabIndex = 0;
+  const shots = [...gallery.children];
+  const offset = (index) => shots[index].offsetLeft - shots[0].offsetLeft;
+  const tabs = release.devices.map(([label, index]) => {
+    const tab = document.createElement("button");
+    tab.type = "button";
+    tab.textContent = label;
+    tab.addEventListener("click", () => {
+      gallery.scrollTo({ left: offset(index), behavior: reduceMotion.matches ? "auto" : "smooth" });
+    });
+    nav.append(tab);
+    return tab;
+  });
+  function mark() {
+    const atEnd = gallery.scrollLeft + gallery.clientWidth >= gallery.scrollWidth - 2;
+    const line = gallery.scrollLeft + gallery.clientWidth * 0.35;
+    let current = 0;
+    release.devices.forEach(([, index], position) => {
+      if (gallery.scrollLeft > 0 && offset(index) <= line) current = position;
+    });
+    if (atEnd && gallery.scrollLeft > 0) current = tabs.length - 1;
+    tabs.forEach((tab, position) => tab.setAttribute("aria-pressed", String(position === current)));
+  }
+  gallery.addEventListener("scroll", mark, { passive: true });
+  tabs.forEach((tab, position) => tab.setAttribute("aria-pressed", String(position === 0)));
+}
+
 function makeNote(release, id) {
   const note = fillRelease("#note-template", release);
   const title = note.querySelector("h3");
@@ -783,6 +885,9 @@ function makeNote(release, id) {
   gallery.setAttribute("aria-label", formatMessage(ui.gallery, { name: release.name }));
   gallery.classList.toggle("gallery-lp", release.format === "LP");
   gallery.append(...release.shots.map((src, index) => makeScreenshot(src, release.name, index)));
+
+  setUpFilm(note.querySelector(".film"), release);
+  setUpDevices(note.querySelector(".device-nav"), gallery, release);
 
   const store = note.querySelector(".store-link");
   const soon = note.querySelector(".store-soon");
@@ -802,7 +907,7 @@ function makeNote(release, id) {
 
   if (release.link) {
     link.href = release.link;
-    link.textContent = formatMessage(ui.visit, { name: release.name });
+    link.textContent = release.linkLabel ?? formatMessage(ui.visit, { name: release.name });
   } else {
     link.remove();
   }
