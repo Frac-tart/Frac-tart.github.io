@@ -99,18 +99,6 @@ body:lang(ja) { line-height: 1.8; line-break: strict; }
   background: linear-gradient(180deg, #0f100ed9, #0f100ec2 47%, #0f100e38 65%, #0f100ed9);
 }
 
-.photo-credit {
-  position: fixed;
-  z-index: 1;
-  inset: auto max(0.5rem, env(safe-area-inset-right)) calc(0.5rem + env(safe-area-inset-bottom)) auto;
-  padding: 0.25rem 0.5rem;
-  background: #0f100edb;
-  color: var(--paper);
-  font-size: 0.6875rem;
-  line-height: 1.35;
-  pointer-events: none;
-}
-
 h1, h2, h3, h4, p, figure, ol, ul, dl, dd { margin: 0; }
 ol, ul { padding: 0; list-style: none; }
 img { display: block; max-inline-size: 100%; }
@@ -536,9 +524,6 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
 @media (max-width: 630px) {
   .masthead-bar { min-block-size: 4rem; }
   .masthead-bar nav { gap: clamp(0.7rem, 3vw, 1rem); }
-  .photo-credit {
-    inset-inline: max(0.5rem, env(safe-area-inset-left)) auto;
-  }
   .scene::after {
     background: linear-gradient(180deg, #0f100ea8, #0f100e99 63%, #0f100ec2);
   }
@@ -675,7 +660,6 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
     <a href="#catalog" data-ui="back">Back to releases</a>
     <a class="social-link" data-x data-ui-label="social">X</a>
   </footer>
-  <p class="photo-credit mono" hidden></p>
 
   <template id="release-template">
     <li>
@@ -728,7 +712,7 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
   </dialog>
 
   <script id="catalog-data" type="application/json">
-{"label":"Frac-tart","x":"https://x.com/Frac_tart","ui":{"lang":"ja","title":"Frac-tart Discography","lead":"自分が使いたくて作ったアプリの中から、完成したものだけ並べています。","releases":"Releases","notes":"Liner notes","features":"Features","platform":"Platform","year":"Year","availability":"Availability","out":"Out now","soon":"Coming soon","soon_store":"Coming soon to the App Store","visit":"Visit {name}","back":"Back to releases","skip":"リリース一覧へ移動","photo":"Photograph","close":"閉じる","enlarge":"{title} を拡大","switch_label":"English","badge":"../discography/apps/app-store-badge-ja.svg","badge_alt":"App Store からダウンロード","store_link":"App Store の {name}","home":"Frac-tart、ページの先頭","nav":"メインナビゲーション","social":"X の Frac-tart","gallery":"{name} のスクリーンショット","screenshot":"{name} のスクリーンショット {number}","support":"Privacy & support","film":"{name} の紹介動画"},"releases":[{"cat":"FT-001","name":"Bonsai-mind","format":"LP","platform":"macOS・Windows・Web","year":"2026","status":"Out now","color":"#5DB3A0","icon":"../discography/apps/bonsai-icon.png","link":"https://bonsai-mind.app/","tagline":"人間は、凡才。だから考えを木にして残す。","about":"名前は盆栽と凡才をかけています。方眼のキャンバスに枝を伸ばしていくマインドマップで、保存するたびに履歴が残ります。どの順番でそう考えたのかを後から追えます。Claude Code や Codex にも同じ地図を開かせられるのが、作った一番の理由です。","tracks":["どこまでも広がる方眼のキャンバス","保存するたびに履歴が残る","Claude Code や Codex が同じ地図を編集できる（MCP）","zip で書き出して AI のチャットに渡せる","大事な枝にハイライト"],"shots":["../discography/apps/bonsai-hero-900.jpg","../discography/apps/bonsai-agents-1000.jpg","../discography/apps/bonsai-history-720.jpg"],"video":{"poster":"../discography/video/pv-ja-poster.jpg","av1":"../discography/video/pv-ja-intro-av1.mp4","h264":"../discography/video/pv-ja-720.mp4"}},{"cat":"FT-007","name":"MyNAS","format":"7\"","platform":"iPhone・iPad・Mac","year":"2026","status":"Out now","color":"#1F5FA8","icon":"../discography/apps/mynas-icon.png","link":"https://frac-tart.github.io/mynas/","tagline":"NAS の写真を、スワイプで仕分ける。","about":"家の NAS につないで、写真を1枚ずつめくりながら残すか消すかを決めるアプリです。右へスワイプすると残り、左へスワイプすると削除の候補に入ります。最後に一覧で確かめるまで、写真は消えません。外出先からは Tailscale でつながります。","tracks":["右で残す、左で削除の候補に","同じ名前の RAW もまとめて仕分け","外出先からも Tailscale で接続","途中で止まった転送は続きから","Mac 版では Claude Code や Codex に整理を頼める（MCP）"],"shots":["../discography/apps/mynas-01.jpg","../discography/apps/mynas-02.jpg","../discography/apps/mynas-03.jpg","../discography/apps/mynas-ipad-photos.jpg","../discography/apps/mynas-ipad-cull.jpg","../discography/apps/mynas-ipad-review.jpg","../discography/apps/mynas-mac-photos.jpg","../discography/apps/mynas-mac-viewer.jpg","../discography/apps/mynas-mac-ai.jpg"],"appStore":"https://apps.apple.com/app/id6850554796","devices":[["iPhone",0],["iPad",3],["Mac",6]],"linkLabel":"Get it for Mac"},{"cat":"FT-006","name":"Lilt","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#F28C28","icon":"../discography/apps/lilt-icon.png","link":null,"tagline":"難しいところだけ、ゆっくり、何度でも。","about":"曲を耳で覚えるためのアプリです。覚えたいフレーズの始まりと終わりを決めて、速度を落として繰り返し聴きます。音の高さは変わりません。名前は、アイルランドで旋律を口で歌い継ぐ lilting から取りました。","tracks":["0.01秒単位で決める A–B ループ","音の高さを変えずに速度を変更","Apple Music、YouTube、ファイル、写真に対応","繰り返しの前に少し間を空ける"],"shots":["../discography/apps/lilt-01.jpg","../discography/apps/lilt-02.jpg","../discography/apps/lilt-03.jpg"],"appStore":"https://apps.apple.com/app/id6850059095","support":"https://frac-tart.github.io/lilt/"},{"cat":"FT-003","name":"enDever","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#FFA645","icon":"../discography/apps/endever-icon.png","link":null,"tagline":"自分用の Web アプリを、公開しないまま iPhone で。","about":"Mac で作った小さな Web アプリがいくつもあって、iPhone で開きたいだけなのにサーバーを借りて公開するのは大げさだと思っていました。enDever は GitHub の Private リポジトリから取ってきて、iPhone の中だけで動かします。一度取り込めば圏外でも使えます。","tracks":["Private リポジトリから取り込む","一度取り込めば圏外でも動く","Mac で直したら更新を押すだけ","データはアプリごとに別々","GitHub に置けない API キーはこちらで持つ"],"shots":["../discography/apps/endever-ja-01.jpg","../discography/apps/endever-ja-02.jpg","../discography/apps/endever-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6845114798","support":"https://frac-tart.github.io/endever/"},{"cat":"FT-005","name":"Stiv","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#1F5FD1","icon":"../discography/apps/stiv-icon.png","link":null,"tagline":"撮って、しゃべって、あとで探せる。","about":"前に出していたアプリを、名前から作り直しました。メモを打つのが面倒なときは、動画で撮って話しておくだけ。話した内容が文字になって要約も付くので、あとから言葉や場所、日付で探せます。","tracks":["撮って話せば、それがメモ","話した言葉を文字にして要約","言葉や場所、日付で探す","撮った場所を地図で見返す","タグで分ける"],"shots":["../discography/apps/stiv-ja-01.jpg","../discography/apps/stiv-ja-02.jpg","../discography/apps/stiv-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844554364","support":"https://frac-tart.github.io/stiv/"},{"cat":"FT-004","name":"VRMocap","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#9B5CF0","icon":"../discography/apps/vrmocap-icon.png","link":null,"tagline":"踊っている動画を、VRM に踊らせる。","about":"Mac mini で自分の VRM を踊らせたことがあって、それを iPhone だけでやりたくて作りました。動画を選ぶと、体と指と表情を端末の中で読み取って、アバターに同じ動きをさせます。動画はどこにも送りません。","tracks":["体と指と表情を iPhone の中で読み取る","VRM 0.x と 1.0 のどちらでも","元の動画と並べて見比べる","元の音声ごと書き出す"],"shots":["../discography/apps/vrmocap-ja-01.jpg","../discography/apps/vrmocap-ja-02.jpg","../discography/apps/vrmocap-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844309226","support":"https://frac-tart.github.io/vrmocap/"},{"cat":"FT-002","name":"MealLens","format":"7\"","platform":"iPhone","year":"2026","status":"Coming soon","color":"#14C39A","icon":"../discography/apps/meallens-icon.png","link":null,"tagline":"撮るだけで、だいたいのカロリー。","about":"食事の写真を撮ると、料理ごとの量と栄養素を AI が見積もります。ずれていたら直してから記録。こちらでサーバーは持っていないので、AI は Anthropic や OpenAI、Gemini から自分のキーで選んでもらう形にしました。写真は選んだ AI の会社へ直接送られます。","tracks":["写真1枚から料理ごとに推定","保存する前にその場で直せる","1日の目標まであとどれくらいか","ヘルスケアに書き込み、歩数や体重を読み込む","AI は自分のキーで選ぶ"],"shots":["../discography/apps/meallens-ja-01.jpg","../discography/apps/meallens-ja-02.jpg","../discography/apps/meallens-ja-03.jpg"],"support":"https://frac-tart.github.io/meallens/"}],"backgrounds":{"hero":{"src":"../discography/bg/hero.jpg","camera":"Canon EOS Kiss X7i"},"ft-001":{"src":"../discography/bg/bonsai.jpg","camera":"X100VI"},"ft-007":{"src":"../discography/bg/meallens.jpg","camera":"ILCE-7CM2"},"ft-006":{"src":"../discography/bg/bonsai.jpg","camera":"X100VI"},"ft-003":{"src":"../discography/bg/endever.jpg","camera":"Canon EOS 6D"},"ft-005":{"src":"../discography/bg/stiv.jpg","camera":"Canon EOS 6D"},"ft-004":{"src":"../discography/bg/vrmocap.jpg","camera":"Canon EOS 6D"},"ft-002":{"src":"../discography/bg/meallens.jpg","camera":"ILCE-7CM2"},"outro":{"src":"../discography/bg/outro.jpg","camera":"Canon EOS 6D"}}}
+{"label":"Frac-tart","x":"https://x.com/Frac_tart","ui":{"lang":"ja","title":"Frac-tart Discography","lead":"自分が使いたくて作ったアプリの中から、完成したものだけ並べています。","releases":"Releases","notes":"Liner notes","features":"Features","platform":"Platform","year":"Year","availability":"Availability","out":"Out now","soon":"Coming soon","soon_store":"Coming soon to the App Store","visit":"Visit {name}","back":"Back to releases","skip":"リリース一覧へ移動","close":"閉じる","enlarge":"{title} を拡大","switch_label":"English","badge":"../discography/apps/app-store-badge-ja.svg","badge_alt":"App Store からダウンロード","store_link":"App Store の {name}","home":"Frac-tart、ページの先頭","nav":"メインナビゲーション","social":"X の Frac-tart","gallery":"{name} のスクリーンショット","screenshot":"{name} のスクリーンショット {number}","support":"Privacy & support","film":"{name} の紹介動画"},"releases":[{"cat":"FT-001","name":"Bonsai-mind","format":"LP","platform":"macOS・Windows・Web","year":"2026","status":"Out now","color":"#5DB3A0","icon":"../discography/apps/bonsai-icon.png","link":"https://bonsai-mind.app/","tagline":"人間は、凡才。だから考えを木にして残す。","about":"名前は盆栽と凡才をかけています。方眼のキャンバスに枝を伸ばしていくマインドマップで、保存するたびに履歴が残ります。どの順番でそう考えたのかを後から追えます。Claude Code や Codex にも同じ地図を開かせられるのが、作った一番の理由です。","tracks":["どこまでも広がる方眼のキャンバス","保存するたびに履歴が残る","Claude Code や Codex が同じ地図を編集できる（MCP）","zip で書き出して AI のチャットに渡せる","大事な枝にハイライト"],"shots":["../discography/apps/bonsai-hero-900.jpg","../discography/apps/bonsai-agents-1000.jpg","../discography/apps/bonsai-history-720.jpg"],"video":{"poster":"../discography/video/pv-ja-poster.jpg","av1":"../discography/video/pv-ja-intro-av1.mp4","h264":"../discography/video/pv-ja-720.mp4"}},{"cat":"FT-007","name":"MyNAS","format":"7\"","platform":"iPhone・iPad・Mac","year":"2026","status":"Out now","color":"#1F5FA8","icon":"../discography/apps/mynas-icon.png","link":"https://frac-tart.github.io/mynas/","tagline":"NAS の写真を、スワイプで仕分ける。","about":"家の NAS につないで、写真を1枚ずつめくりながら残すか消すかを決めるアプリです。右へスワイプすると残り、左へスワイプすると削除の候補に入ります。最後に一覧で確かめるまで、写真は消えません。外出先からは Tailscale でつながります。","tracks":["右で残す、左で削除の候補に","同じ名前の RAW もまとめて仕分け","外出先からも Tailscale で接続","途中で止まった転送は続きから","Mac 版では Claude Code や Codex に整理を頼める（MCP）"],"shots":["../discography/apps/mynas-01.jpg","../discography/apps/mynas-02.jpg","../discography/apps/mynas-03.jpg","../discography/apps/mynas-ipad-photos.jpg","../discography/apps/mynas-ipad-cull.jpg","../discography/apps/mynas-ipad-review.jpg","../discography/apps/mynas-mac-photos.jpg","../discography/apps/mynas-mac-viewer.jpg","../discography/apps/mynas-mac-ai.jpg"],"appStore":"https://apps.apple.com/app/id6850554796","devices":[["iPhone",0],["iPad",3],["Mac",6]],"linkLabel":"Get it for Mac"},{"cat":"FT-006","name":"Lilt","format":"7\"","platform":"iPhone・Web","year":"2026","status":"Out now","color":"#F28C28","icon":"../discography/apps/lilt-icon.png","link":"https://lilt-loop.com/","linkLabel":"Open in browser","tagline":"難しいところだけ、ゆっくり、何度でも。","about":"曲を耳で覚えるためのアプリです。覚えたいフレーズの始まりと終わりを決めて、速度を落として繰り返し聴きます。音の高さは変わりません。名前は、アイルランドで旋律を口で歌い継ぐ lilting から取りました。","tracks":["0.01秒単位で決める A–B ループ","音の高さを変えずに速度を変更","Apple Music、YouTube、ファイル、写真に対応","繰り返しの前に少し間を空ける"],"shots":["../discography/apps/lilt-01.jpg","../discography/apps/lilt-02.jpg","../discography/apps/lilt-03.jpg"],"appStore":"https://apps.apple.com/app/id6850059095","support":"https://frac-tart.github.io/lilt/"},{"cat":"FT-003","name":"enDever","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#FFA645","icon":"../discography/apps/endever-icon.png","link":null,"tagline":"自分用の Web アプリを、公開しないまま iPhone で。","about":"Mac で作った小さな Web アプリがいくつもあって、iPhone で開きたいだけなのにサーバーを借りて公開するのは大げさだと思っていました。enDever は GitHub の Private リポジトリから取ってきて、iPhone の中だけで動かします。一度取り込めば圏外でも使えます。","tracks":["Private リポジトリから取り込む","一度取り込めば圏外でも動く","Mac で直したら更新を押すだけ","データはアプリごとに別々","GitHub に置けない API キーはこちらで持つ"],"shots":["../discography/apps/endever-ja-01.jpg","../discography/apps/endever-ja-02.jpg","../discography/apps/endever-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6845114798","support":"https://frac-tart.github.io/endever/"},{"cat":"FT-005","name":"Stiv","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#1F5FD1","icon":"../discography/apps/stiv-icon.png","link":null,"tagline":"撮って、しゃべって、あとで探せる。","about":"前に出していたアプリを、名前から作り直しました。メモを打つのが面倒なときは、動画で撮って話しておくだけ。話した内容が文字になって要約も付くので、あとから言葉や場所、日付で探せます。","tracks":["撮って話せば、それがメモ","話した言葉を文字にして要約","言葉や場所、日付で探す","撮った場所を地図で見返す","タグで分ける"],"shots":["../discography/apps/stiv-ja-01.jpg","../discography/apps/stiv-ja-02.jpg","../discography/apps/stiv-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844554364","support":"https://frac-tart.github.io/stiv/"},{"cat":"FT-004","name":"VRMocap","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#9B5CF0","icon":"../discography/apps/vrmocap-icon.png","link":null,"tagline":"踊っている動画を、VRM に踊らせる。","about":"Mac mini で自分の VRM を踊らせたことがあって、それを iPhone だけでやりたくて作りました。動画を選ぶと、体と指と表情を端末の中で読み取って、アバターに同じ動きをさせます。動画はどこにも送りません。","tracks":["体と指と表情を iPhone の中で読み取る","VRM 0.x と 1.0 のどちらでも","元の動画と並べて見比べる","元の音声ごと書き出す"],"shots":["../discography/apps/vrmocap-ja-01.jpg","../discography/apps/vrmocap-ja-02.jpg","../discography/apps/vrmocap-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844309226","support":"https://frac-tart.github.io/vrmocap/"},{"cat":"FT-002","name":"MealLens","format":"7\"","platform":"iPhone","year":"2026","status":"Coming soon","color":"#14C39A","icon":"../discography/apps/meallens-icon.png","link":null,"tagline":"撮るだけで、だいたいのカロリー。","about":"食事の写真を撮ると、料理ごとの量と栄養素を AI が見積もります。ずれていたら直してから記録。こちらでサーバーは持っていないので、AI は Anthropic や OpenAI、Gemini から自分のキーで選んでもらう形にしました。写真は選んだ AI の会社へ直接送られます。","tracks":["写真1枚から料理ごとに推定","保存する前にその場で直せる","1日の目標まであとどれくらいか","ヘルスケアに書き込み、歩数や体重を読み込む","AI は自分のキーで選ぶ"],"shots":["../discography/apps/meallens-ja-01.jpg","../discography/apps/meallens-ja-02.jpg","../discography/apps/meallens-ja-03.jpg"],"support":"https://frac-tart.github.io/meallens/"}],"backgrounds":{"hero":{"src":"../discography/bg/hero.jpg"},"ft-001":{"src":"../discography/bg/bonsai.jpg"},"ft-007":{"src":"../discography/bg/meallens.jpg"},"ft-006":{"src":"../discography/bg/bonsai.jpg"},"ft-003":{"src":"../discography/bg/endever.jpg"},"ft-005":{"src":"../discography/bg/stiv.jpg"},"ft-004":{"src":"../discography/bg/vrmocap.jpg"},"ft-002":{"src":"../discography/bg/meallens.jpg"},"outro":{"src":"../discography/bg/outro.jpg"}}}
   </script>
   <script>
 "use strict";
@@ -926,7 +910,6 @@ releases.forEach((release) => {
 
 function setUpScenery() {
   const scenery = document.querySelector(".scenery");
-  const credit = document.querySelector(".photo-credit");
   const sections = [...document.querySelectorAll(".release-note, #outro")].reverse();
   const scenes = new Map();
   const fadeTiming = { duration: 760, easing: "ease" };
@@ -947,17 +930,10 @@ function setUpScenery() {
 
   let activeId;
   let fades = [];
-  let creditFrame;
-
-  function updateCredit(id) {
-    credit.textContent = `${ui.photo} — ${backgrounds[id].camera}`;
-    credit.hidden = false;
-  }
 
   function cancelFades() {
     fades.forEach((fade) => fade.cancel());
     fades = [];
-    cancelAnimationFrame(creditFrame);
   }
 
   function show(id) {
@@ -971,8 +947,6 @@ function setUpScenery() {
     cancelFades();
     activeId = id;
 
-    let incomingFade;
-    let strongestOutgoing = 0;
     const startTime = document.timeline.currentTime;
     for (const [key, scene] of scenes) {
       const isIncoming = key === id;
@@ -985,26 +959,7 @@ function setUpScenery() {
       const fade = scene.animate([{ opacity }, { opacity: finalOpacity }], fadeTiming);
       fade.startTime = startTime;
       fades.push(fade);
-      if (isIncoming) incomingFade = fade;
-      else strongestOutgoing = Math.max(strongestOutgoing, opacity);
     }
-
-    const opacityGap = strongestOutgoing - (weights.get(id) ?? 1);
-    if (!incomingFade || opacityGap <= 0) {
-      updateCredit(id);
-      return;
-    }
-
-    // Both weights use the same eased progress. Change the credit when they cross.
-    const crossover = opacityGap / (1 + opacityGap);
-    function syncCredit() {
-      if ((incomingFade.effect.getComputedTiming().progress ?? 1) >= crossover) {
-        updateCredit(id);
-      } else {
-        creditFrame = requestAnimationFrame(syncCredit);
-      }
-    }
-    creditFrame = requestAnimationFrame(syncCredit);
   }
 
   function updateScene(readingLine) {
@@ -1030,7 +985,6 @@ function setUpScenery() {
   reduceMotion.addEventListener("change", ({ matches }) => {
     if (matches) {
       cancelFades();
-      updateCredit(activeId);
     }
   });
 }
