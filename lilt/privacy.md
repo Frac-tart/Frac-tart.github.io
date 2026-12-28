@@ -10,7 +10,7 @@ title: "Lilt Privacy Policy"
 
 ## 日本語
 
-施行日: 2026年12月21日（改定日: 2026年12月26日）
+施行日: 2026年12月21日（改定日: 2026年12月28日）
 
 iPhone アプリ「Lilt」（以下「本アプリ」）の開発者である Frac-tart（以下「開発者」）は、本アプリでの利用者の情報の扱いを、次のとおり定めます。
 
@@ -36,7 +36,7 @@ iPhone アプリ「Lilt」（以下「本アプリ」）の開発者である Fr
 ### 3. 外部サービスとの連携（Apple Music・YouTube）
 
 - **Apple Music**: ライブラリから選んだ曲は、端末の Apple Music の再生機能（MPMusicPlayerController / MusicKit）を使って再生します。曲の音声データはアプリ内にコピーせず、DRM を解除しません。アートワークの取得などで Apple のサービスと通信する場合があり、これには Apple のプライバシーポリシー（https://www.apple.com/legal/privacy/ ）が適用されます。
-- **YouTube・YouTube Music**: 利用者が入力した URL の動画は、YouTube 公式の埋め込みプレイヤー（IFrame Player API）をアプリ内の WebView（WKWebView）で表示して再生します。動画や音声のダウンロードや抜き出しはしません。YouTube へのログインは Google のログイン画面で進め、本アプリはパスワードや認証情報を受け取りません（ログイン状態は iOS の WebView の保存領域にのみ保持されます）。また、題名・チャンネル名・サムネイルの表示のため、YouTube 公式の oEmbed とサムネイル画像へ接続します。これらには Google のプライバシーポリシー（https://policies.google.com/privacy ）および YouTube の利用規約が適用されます。
+- **YouTube・YouTube Music**: 利用者が入力した URL の動画は、YouTube 公式の埋め込みプレイヤー（IFrame Player API）をアプリ内の WebView（WKWebView）で表示して再生します。動画や音声のダウンロードや抜き出しはしません。YouTube へのログインは Google のログイン画面で進め、本アプリはパスワードや認証情報を受け取りません（ログイン状態は iOS の WebView の保存領域にのみ保持されます）。また、題名・チャンネル名・サムネイルの表示のため、YouTube 公式の oEmbed とサムネイル画像へ接続します。バージョン 1.2.1 以降では、「YouTube Music」を押すと、YouTube Music の公式ページ（music.youtube.com）がアプリ内の WebView に表示されます。そのページで入力した検索語や操作は Google に送られます。本アプリが受け取るのは、選んだ曲の URL だけです。これらには Google のプライバシーポリシー（https://policies.google.com/privacy ）および YouTube の利用規約が適用されます。
 
 ### 4. 広告（Google AdMob）
 
@@ -87,7 +87,7 @@ iPhone アプリ「Lilt」（以下「本アプリ」）の開発者である Fr
 本アプリから外部に送られる情報は、次の 4 つに限られます。開発者のサーバーへの送信はありません。
 
 - 無料版での Google LLC への送信（上の 4。目的: 広告の表示・効果の測定・不正の防止・不具合の調査）
-- 利用者が YouTube・YouTube Music の動画を開く、またはログインするときの Google / YouTube への通信（上の 3）
+- 利用者が YouTube・YouTube Music の動画を開く、YouTube Music のページで曲を探す、またはログインするときの Google / YouTube への通信（上の 3）
 - 利用者が Apple Music のライブラリから曲を選ぶときの Apple のサービスへの通信（上の 3）
 - 新しいバージョンの有無を確かめるための GitHub, Inc.（GitHub Pages）への通信（バージョン 1.0.1 以降）。公開されている設定ファイルを読み込むだけで、本アプリから利用者の情報は送りません。通信に伴い、IP アドレスなどが GitHub に記録される場合があります
 
@@ -104,7 +104,7 @@ iPhone アプリ「Lilt」（以下「本アプリ」）の開発者である Fr
 
 ## English
 
-Effective date: December 21, 2026 (revised December 26, 2026)
+Effective date: December 21, 2026 (revised December 28, 2026)
 
 This policy explains how Frac-tart ("the developer") of the iPhone app "Lilt" ("the app") handles information in the app.
 
@@ -130,7 +130,7 @@ When you import audio or video from the Files app, or a video from the Photos ap
 ### 3. Third-party services (Apple Music and YouTube)
 
 - **Apple Music**: Tracks selected from your library play through Apple's system playback frameworks (MPMusicPlayerController / MusicKit). The app does not copy Apple Music audio files or bypass DRM. Fetching artwork or catalog information may connect to Apple's services, which are governed by Apple's Privacy Policy (https://www.apple.com/legal/privacy/).
-- **YouTube and YouTube Music**: Links you enter play inside YouTube's official embedded player (IFrame Player API) in a WKWebView. The app does not download videos or extract audio from YouTube. Sign-in takes place on Google's own sign-in page; Lilt never receives your password or credentials, and your session is kept only in iOS's WebView data store. To display titles, channel names, and thumbnails, the app requests YouTube's official oEmbed endpoint and thumbnail images. These connections are governed by Google's Privacy Policy (https://policies.google.com/privacy) and the YouTube Terms of Service.
+- **YouTube and YouTube Music**: Links you enter play inside YouTube's official embedded player (IFrame Player API) in a WKWebView. The app does not download videos or extract audio from YouTube. Sign-in takes place on Google's own sign-in page; Lilt never receives your password or credentials, and your session is kept only in iOS's WebView data store. To display titles, channel names, and thumbnails, the app requests YouTube's official oEmbed endpoint and thumbnail images. In version 1.2.1 and later, tapping "YouTube Music" shows the official YouTube Music page (music.youtube.com) in a WebView inside the app. What you search for and do on that page is sent to Google; Lilt receives only the URL of the song you choose. These connections are governed by Google's Privacy Policy (https://policies.google.com/privacy) and the YouTube Terms of Service.
 
 ### 4. Ads (Google AdMob)
 
@@ -181,7 +181,7 @@ The app is not directed at children under 13 (or the minimum age required in you
 The only information sent outside the app is:
 
 - Ad data sent to Google LLC in the free version (section 4, for serving and measuring ads, preventing fraud, and diagnostics)
-- Connections to Google / YouTube when you sign in to YouTube or open a YouTube / YouTube Music link (section 3)
+- Connections to Google / YouTube when you sign in to YouTube, search on the YouTube Music page, or open a YouTube / YouTube Music link (section 3)
 - Connections to GitHub, Inc. (GitHub Pages) to check whether a new version is available (version 1.0.1 and later). The app only reads a public settings file and does not send your information; GitHub may log connection data such as your IP address
 - Connections to Apple services when you use tracks from your Apple Music library (section 3)
 

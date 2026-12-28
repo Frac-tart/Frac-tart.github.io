@@ -15,9 +15,10 @@ Lilt（リルト）は、曲を耳で覚えて練習するための iPhone ア�
 ### よくある質問
 
 **どの音源から練習できますか？**
-ホーム画面の 4 つのボタンから曲や動画を開けます。
+ホーム画面の 5 つのボタンから曲や動画を開けます。
 - **Apple Music**: 端末のライブラリに入っている曲（Apple Music サブスクリプションの曲を含みます）を選んで再生します。曲のデータはアプリ内にコピーしません。
-- **YouTube・YouTube Music**: 共有ボタンでコピーした動画や曲の URL を貼り付け、公式の埋め込みプレイヤーで再生します。
+- **YouTube Music**（バージョン 1.2.1 以降）: アプリ内に表示される公式ページで曲を検索し、選ぶと練習画面で開きます。
+- **YouTube**: 共有ボタンでコピーした YouTube・YouTube Music の URL を貼り付け、公式の埋め込みプレイヤーで再生します。
 - **ファイル**: 「ファイル」アプリ（iPhone 内・iCloud Drive・Google ドライブなど）から音声や動画を取り込みます。取り込んだファイルは端末内のアプリ領域に保存されます。
 - **写真**: 「写真」アプリから動画を取り込みます。選んだ動画だけがアプリに渡り、端末内に保存されます。
 
@@ -77,9 +78,10 @@ Lilt is an iPhone app for learning tunes by ear. Loop any A–B section and chan
 ### FAQ
 
 **What audio and video sources can I practice with?**
-Choose from four sources on the home screen:
+Choose from five sources on the home screen:
 - **Apple Music**: Pick tracks from your Apple Music library (including subscription songs). Track audio is not copied into Lilt.
-- **YouTube & YouTube Music**: Paste a video or song link copied with Share to practice inside the official embedded player.
+- **YouTube Music** (version 1.2.1 and later): Search on the official page shown inside the app, then choose a song to open it for practice.
+- **YouTube**: Paste a YouTube or YouTube Music link copied with Share to practice inside the official embedded player.
 - **Files**: Import audio or video files from the Files app (On My iPhone, iCloud Drive, Google Drive, and other providers). Imported files are copied into Lilt on your device.
 - **Photos**: Import a video from the Photos app. Only the video you choose is passed to Lilt and stored on your device.
 
