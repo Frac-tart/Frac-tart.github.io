@@ -11,9 +11,9 @@ permalink: /meallens/privacy/
 
 ## 日本語
 
-制定日: 2026年12月9日
+制定日: 2026年12月9日（最終改定: 2026年12月29日）
 
-iPhone アプリ「MealLens」（以下「本アプリ」）の開発者（以下「開発者」）は、本アプリでの利用者の情報の扱いを、次のとおり定めます。
+iPhone アプリ「MealLens」（以下「本アプリ」）の開発者である Frac-tart（以下「開発者」）は、本アプリでの利用者の情報の扱いを、次のとおり定めます。
 
 ### 1. 本アプリが端末の中だけで扱うもの
 
@@ -110,16 +110,25 @@ iPhone アプリ「MealLens」（以下「本アプリ」）の開発者（以�
 
 ### 10. 外部への送信についてのまとめ
 
-本アプリから端末の外に送られる情報は、次の 2 系統のみです。
+本アプリから端末の外に送られる情報は、次の 4 つだけです。
 
 1. 利用者が設定・同意した AI サービスへの直接送信（送信先: 利用者が選んだ AI 会社またはサーバー、目的: 食事写真の栄養推定・AI チャットによる食生活の相談）
 2. 無料版における広告 SDK から Google LLC への送信（送信先: Google LLC、目的: 広告の表示・効果測定・不正防止・不具合調査。健康データは含まない）
+3. 購入と復元のための Apple の App Store との通信（上の 6）
+4. 新しいバージョンの有無を確かめるため、GitHub, Inc.（GitHub Pages）から公開の設定ファイルを読み込みます。本アプリから利用者の情報は送りませんが、通信に伴い、IP アドレスなどが GitHub に記録される場合があります
 
 ### 11. このポリシーの変更
 
 内容を変えるときは、このページを更新し、制定日・改定日を書き換えます。大きな変更は本アプリの更新内容でもお知らせします。
 
-### 12. お問い合わせ
+### 12. お問い合わせと、情報の開示などの請求
+
+- **お問い合わせで受け取る情報**: メールアドレスと内容は、回答と不具合の調査だけに使います。メールは Google LLC の Gmail で受け取ります。法令に基づく場合を除き、本人の同意なく第三者に提供しません。
+- **開示などの請求**: 開発者が持つご自身の情報について、利用目的の通知、開示、訂正、利用の停止、削除を請求できます。下のメールにご連絡ください。ご本人であることを確かめ、法令に従って対応します。
+- **安全管理**: 開発者は自分のサーバーを持たず、アプリの中の情報を預かりません。API キーは、iPhone のキーチェーンに保存します。
+- **住所と氏名**: 開発者の住所と氏名は、請求があれば遅滞なくお知らせします。
+
+開発者: Frac-tart（日本の個人事業）
 
 メール: <fractal.tart@gmail.com>
 
@@ -127,9 +136,9 @@ iPhone アプリ「MealLens」（以下「本アプリ」）の開発者（以�
 
 ## English
 
-Effective date: December 9, 2026
+Effective date: December 9, 2026 (last revised December 29, 2026)
 
-This policy explains how the developer ("the developer") of the iPhone app "MealLens" ("the app") handles information in the app.
+This policy explains how Frac-tart ("the developer"), the developer of the iPhone app "MealLens" ("the app") handles information in the app.
 
 ### 1. What stays on your device
 
@@ -226,15 +235,24 @@ The app is not directed at children under 13 (or the minimum age required in you
 
 ### 10. Summary of external transmissions
 
-Information leaves your device in only two ways:
+Information leaves your device in only four ways:
 
 1. Direct transmission to the AI provider or server you configure and consent to (purpose: meal photo estimation and AI nutrition chat).
 2. In the free version only, data sent by the Google Mobile Ads / UMP SDKs to Google LLC (purpose: serving and measuring ads, fraud prevention, and diagnostics; never includes health or meal data).
+3. Communication with Apple's App Store to purchase and restore (section 6).
+4. To check for a new version, the app downloads a public settings file from GitHub, Inc. (GitHub Pages). The app sends no information about you, but GitHub may log your IP address and similar connection data.
 
 ### 11. Changes to this policy
 
 If this policy changes, this page and the date above will be updated. Significant changes will also be noted in the app's release notes.
 
-### 12. Contact
+### 12. Contact and your requests
+
+- **Information you send us**: We use your email address and message only to reply and to investigate problems. Email is received through Gmail, a service of Google LLC. We do not give it to third parties without your consent, except where the law requires it.
+- **Your requests**: You can ask us to tell you why we use the information we hold about you, or to disclose, correct, stop using, or delete it. Write to the address below. We will confirm your identity and respond as the law requires.
+- **Security**: The developer has no server of its own and does not hold the information in the app. API keys are stored in the iPhone keychain.
+- **Address and name**: The developer's address and name are provided without delay on request.
+
+Developer: Frac-tart (sole proprietor, Japan)
 
 Email: <fractal.tart@gmail.com>
