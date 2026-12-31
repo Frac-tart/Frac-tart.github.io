@@ -428,6 +428,28 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
 .visit-link:hover,
 .close-viewer:hover { background: var(--paper); color: var(--vinyl); }
 
+.highlight {
+  margin-block: 1rem 1.15rem;
+  padding-block: 0.9rem;
+  border-block: 1px solid var(--groove);
+}
+.highlight figcaption { font-size: 0.9375rem; font-weight: 700; }
+.highlight dl { display: flex; align-items: baseline; gap: clamp(1.25rem, 4vw, 2.75rem); margin-block: 0.5rem; }
+.highlight dt { font-size: 0.75rem; color: var(--dust); }
+.highlight dd {
+  margin: 0;
+  font-family: var(--display);
+  font-size: clamp(1.35rem, 2.4vw, 1.9rem);
+  font-weight: 800;
+  line-height: 1.1;
+  letter-spacing: -0.03em;
+  white-space: nowrap;
+  color: var(--dust);
+}
+.highlight .now dd { font-size: clamp(2.75rem, 5.6vw, 4.25rem); line-height: 1; color: var(--paper); }
+.highlight p { max-inline-size: 54ch; font-size: 0.75rem; line-height: 1.5; color: var(--dust); }
+
+.source-link { margin-inline-start: 1.25rem; }
 .feature-heading { margin-block: 1.45rem 0.45rem; font-size: 0.9375rem; font-weight: 700; }
 .features { border-block-end: 1px solid var(--groove); }
 .features li {
@@ -580,7 +602,7 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
 }
 @media (prefers-reduced-motion: reduce) { .store-link { transition: none; } }
 .support-line { margin-block: 0.75rem 0; font-size: 0.8125rem; }
-.support-link { color: var(--dust); text-underline-offset: 0.2em; }
+.support-link, .source-link { color: var(--dust); text-underline-offset: 0.2em; }
 .release-note h3 { white-space: nowrap; }
 @media (min-width: 631px) { .release-note[id="ft-001"] h3 { font-size: clamp(1.9rem, 4.1vw, 3.6rem); } }
 .visit-link + .store-link { margin-inline-start: 0.75rem; vertical-align: middle; }
@@ -693,6 +715,11 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
         <p class="note-index mono"><span data-cat></span><span data-format></span></p>
         <h3 data-name></h3>
         <p class="tagline" data-tagline></p>
+        <figure class="highlight">
+          <figcaption></figcaption>
+          <dl><div><dt></dt><dd></dd></div><div class="now"><dt></dt><dd></dd></div></dl>
+          <p></p>
+        </figure>
         <p class="about" data-about></p>
         <dl class="note-meta mono">
           <div><dt data-ui="platform">Platform</dt><dd data-platform></dd></div>
@@ -702,7 +729,7 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
         <a class="visit-link"></a>
         <a class="store-link" target="_blank" rel="noopener"></a>
         <p class="store-soon mono" data-ui="soon_store">Coming soon to the App Store</p>
-        <p class="support-line"><a class="support-link" data-ui="support">Privacy &amp; support</a></p>
+        <p class="support-line"><a class="support-link" data-ui="support">Privacy &amp; support</a><a class="source-link">Source on GitHub</a></p>
         <h4 class="feature-heading" data-ui="features">Features</h4>
         <ul class="features" role="list"></ul>
       </div>
@@ -722,7 +749,7 @@ h1 { font-size: clamp(2.25rem, 10.25vw, 6rem); }
   </dialog>
 
   <script id="catalog-data" type="application/json">
-{"label":"Frac-tart","x":"https://x.com/Frac_tart","ui":{"lang":"ja","title":"Frac-tart Discography","lead":"自分が使いたくて作ったアプリの中から、完成したものだけ並べています。","releases":"Releases","notes":"Liner notes","features":"Features","platform":"Platform","year":"Year","availability":"Availability","out":"Out now","soon":"Coming soon","soon_store":"Coming soon to the App Store","visit":"Visit {name}","back":"Back to releases","skip":"リリース一覧へ移動","close":"閉じる","enlarge":"{title} を拡大","switch_label":"English","badge":"../discography/apps/app-store-badge-ja.svg","badge_alt":"App Store からダウンロード","store_link":"App Store の {name}","home":"Frac-tart、ページの先頭","nav":"メインナビゲーション","social":"X の Frac-tart","gallery":"{name} のスクリーンショット","screenshot":"{name} のスクリーンショット {number}","support":"Privacy & support","film":"{name} の紹介動画"},"releases":[{"cat":"FT-001","name":"Bonsai-mind","format":"LP","platform":"macOS・Windows・Web","year":"2026","status":"Out now","color":"#5DB3A0","icon":"../discography/apps/bonsai-icon.png","link":"https://bonsai-mind.app/","tagline":"人間は、凡才。だから考えを木にして残す。","about":"名前は盆栽と凡才をかけています。方眼のキャンバスに枝を伸ばしていくマインドマップで、保存するたびに履歴が残ります。どの順番でそう考えたのかを後から追えます。Claude Code や Codex にも同じ地図を開かせられるのが、作った一番の理由です。","tracks":["どこまでも広がる方眼のキャンバス","保存するたびに履歴が残る","Claude Code や Codex が同じ地図を編集できる（MCP）","zip で書き出して AI のチャットに渡せる","大事な枝にハイライト"],"shots":["../discography/apps/bonsai-hero-900.jpg","../discography/apps/bonsai-agents-1000.jpg","../discography/apps/bonsai-history-720.jpg"],"video":{"poster":"../discography/video/pv-ja-poster.jpg","av1":"../discography/video/pv-ja-intro-av1.mp4","h264":"../discography/video/pv-ja-720.mp4"}},{"cat":"FT-008","name":"Deskmote","format":"7\"","platform":"iPhone・iPad","year":"2026","status":"Coming soon","color":"#3E6FE0","icon":"../discography/apps/deskmote-icon.png","link":null,"tagline":"iPhone が、自宅の Mac のトラックパッドに。","about":"上に Mac の画面、下にトラックパッド。iPhone を縦に持ったまま、外出先から自宅の Mac を操作するアプリです。ボタンの近くで指を離すと、ポインタがボタンに吸い付きます。入力欄を押すと、トラックパッドがキーボードに変わります。Tailscale の接続機能を内蔵しているので、iPhone に Tailscale の公式アプリを入れる必要はありません。Mac には無料の Deskmote Host を入れて使います。","tracks":["いつものトラックパッドと同じ指の操作","ポインタがボタンに吸い付く","Mac への入力は iPhone のキーボードで","Tailscale 内蔵","遅い回線では映像を軽くして送る"],"shots":["../discography/apps/deskmote-01.jpg","../discography/apps/deskmote-02.jpg","../discography/apps/deskmote-03.jpg","../discography/apps/deskmote-ipad-control.jpg","../discography/apps/deskmote-ipad-keyboard.jpg"],"devices":[["iPhone",0],["iPad",3]],"video":{"poster":"../discography/video/deskmote-poster.jpg","av1":"../discography/video/deskmote-ja-av1.mp4","h264":"../discography/video/deskmote-ja-720.mp4"}},{"cat":"FT-007","name":"MyNAS","format":"7\"","platform":"iPhone・iPad・Mac","year":"2026","status":"Out now","color":"#1F5FA8","icon":"../discography/apps/mynas-icon.png","link":"https://frac-tart.github.io/mynas/","tagline":"NAS の写真を、スワイプで仕分ける。","about":"家の NAS につないで、写真を1枚ずつめくりながら残すか消すかを決めるアプリです。右へスワイプすると残り、左へスワイプすると削除の候補に入ります。最後に一覧で確かめるまで、写真は消えません。外出先からは Tailscale でつながります。","tracks":["右で残す、左で削除の候補に","同じ名前の RAW もまとめて仕分け","外出先からも Tailscale で接続","途中で止まった転送は続きから","Mac 版では Claude Code や Codex に整理を頼める（MCP）"],"shots":["../discography/apps/mynas-01.jpg","../discography/apps/mynas-02.jpg","../discography/apps/mynas-03.jpg","../discography/apps/mynas-ipad-photos.jpg","../discography/apps/mynas-ipad-cull.jpg","../discography/apps/mynas-ipad-review.jpg","../discography/apps/mynas-mac-photos.jpg","../discography/apps/mynas-mac-viewer.jpg","../discography/apps/mynas-mac-ai.jpg"],"appStore":"https://apps.apple.com/app/id6850554796","devices":[["iPhone",0],["iPad",3],["Mac",6]],"linkLabel":"Get it for Mac"},{"cat":"FT-006","name":"Lilt","format":"7\"","platform":"iPhone・Web","year":"2026","status":"Out now","color":"#F28C28","icon":"../discography/apps/lilt-icon.png","link":"https://lilt-loop.com/","linkLabel":"Open in browser","tagline":"難しいところだけ、ゆっくり、何度でも。","about":"曲を耳で覚えるためのアプリです。覚えたいフレーズの始まりと終わりを決めて、速度を落として繰り返し聴きます。音の高さは変わりません。名前は、アイルランドで旋律を口で歌い継ぐ lilting から取りました。","tracks":["0.01秒単位で決める A–B ループ","音の高さを変えずに速度を変更","Apple Music、YouTube、ファイル、写真に対応","繰り返しの前に少し間を空ける"],"shots":["../discography/apps/lilt-01.jpg","../discography/apps/lilt-02.jpg","../discography/apps/lilt-03.jpg"],"appStore":"https://apps.apple.com/app/id6850059095","support":"https://frac-tart.github.io/lilt/"},{"cat":"FT-003","name":"enDever","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#FFA645","icon":"../discography/apps/endever-icon.png","link":null,"tagline":"自分用の Web アプリを、公開しないまま iPhone で。","about":"Mac で作った小さな Web アプリがいくつもあって、iPhone で開きたいだけなのにサーバーを借りて公開するのは大げさだと思っていました。enDever は GitHub の Private リポジトリから取ってきて、iPhone の中だけで動かします。一度取り込めば圏外でも使えます。","tracks":["Private リポジトリから取り込む","一度取り込めば圏外でも動く","Mac で直したら更新を押すだけ","データはアプリごとに別々","GitHub に置けない API キーはこちらで持つ"],"shots":["../discography/apps/endever-ja-01.jpg","../discography/apps/endever-ja-02.jpg","../discography/apps/endever-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6845114798","support":"https://frac-tart.github.io/endever/"},{"cat":"FT-005","name":"Stiv","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#1F5FD1","icon":"../discography/apps/stiv-icon.png","link":null,"tagline":"撮って、しゃべって、あとで探せる。","about":"前に出していたアプリを、名前から作り直しました。メモを打つのが面倒なときは、動画で撮って話しておくだけ。話した内容が文字になって要約も付くので、あとから言葉や場所、日付で探せます。","tracks":["撮って話せば、それがメモ","話した言葉を文字にして要約","言葉や場所、日付で探す","撮った場所を地図で見返す","タグで分ける"],"shots":["../discography/apps/stiv-ja-01.jpg","../discography/apps/stiv-ja-02.jpg","../discography/apps/stiv-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844554364","support":"https://frac-tart.github.io/stiv/"},{"cat":"FT-004","name":"VRMocap","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#9B5CF0","icon":"../discography/apps/vrmocap-icon.png","link":null,"tagline":"踊っている動画を、VRM に踊らせる。","about":"Mac mini で自分の VRM を踊らせたことがあって、それを iPhone だけでやりたくて作りました。動画を選ぶと、体と指と表情を端末の中で読み取って、アバターに同じ動きをさせます。動画はどこにも送りません。","tracks":["体と指と表情を iPhone の中で読み取る","VRM 0.x と 1.0 のどちらでも","元の動画と並べて見比べる","元の音声ごと書き出す"],"shots":["../discography/apps/vrmocap-ja-01.jpg","../discography/apps/vrmocap-ja-02.jpg","../discography/apps/vrmocap-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844309226","support":"https://frac-tart.github.io/vrmocap/"},{"cat":"FT-002","name":"MealLens","format":"7\"","platform":"iPhone","year":"2026","status":"Coming soon","color":"#14C39A","icon":"../discography/apps/meallens-icon.png","link":null,"tagline":"撮るだけで、だいたいのカロリー。","about":"食事の写真を撮ると、料理ごとの量と栄養素を AI が見積もります。ずれていたら直してから記録。こちらでサーバーは持っていないので、AI は Anthropic や OpenAI、Gemini から自分のキーで選んでもらう形にしました。写真は選んだ AI の会社へ直接送られます。","tracks":["写真1枚から料理ごとに推定","保存する前にその場で直せる","1日の目標まであとどれくらいか","ヘルスケアに書き込み、歩数や体重を読み込む","AI は自分のキーで選ぶ"],"shots":["../discography/apps/meallens-ja-01.jpg","../discography/apps/meallens-ja-02.jpg","../discography/apps/meallens-ja-03.jpg"],"support":"https://frac-tart.github.io/meallens/"}],"backgrounds":{"hero":{"src":"../discography/bg/hero.jpg"},"ft-001":{"src":"../discography/bg/bonsai.jpg"},"ft-008":{"src":"../discography/bg/vrmocap.jpg"},"ft-007":{"src":"../discography/bg/meallens.jpg"},"ft-006":{"src":"../discography/bg/bonsai.jpg"},"ft-003":{"src":"../discography/bg/endever.jpg"},"ft-005":{"src":"../discography/bg/stiv.jpg"},"ft-004":{"src":"../discography/bg/vrmocap.jpg"},"ft-002":{"src":"../discography/bg/meallens.jpg"},"outro":{"src":"../discography/bg/outro.jpg"}}}
+{"label":"Frac-tart","x":"https://x.com/Frac_tart","ui":{"lang":"ja","title":"Frac-tart Discography","lead":"自分が使いたくて作ったアプリの中から、完成したものだけ並べています。","releases":"Releases","notes":"Liner notes","features":"Features","platform":"Platform","year":"Year","availability":"Availability","out":"Out now","soon":"Coming soon","soon_store":"Coming soon to the App Store","visit":"Visit {name}","back":"Back to releases","skip":"リリース一覧へ移動","close":"閉じる","enlarge":"{title} を拡大","switch_label":"English","badge":"../discography/apps/app-store-badge-ja.svg","badge_alt":"App Store からダウンロード","store_link":"App Store の {name}","home":"Frac-tart、ページの先頭","nav":"メインナビゲーション","social":"X の Frac-tart","gallery":"{name} のスクリーンショット","screenshot":"{name} のスクリーンショット {number}","support":"Privacy & support","film":"{name} の紹介動画"},"releases":[{"cat":"FT-001","name":"Bonsai-mind","format":"LP","platform":"macOS・Windows・Web","year":"2026","status":"Out now","color":"#5DB3A0","icon":"../discography/apps/bonsai-icon.png","link":"https://bonsai-mind.app/","tagline":"人間は、凡才。だから考えを木にして残す。","about":"名前は盆栽と凡才をかけています。方眼のキャンバスに枝を伸ばしていくマインドマップで、保存するたびに履歴が残ります。どの順番でそう考えたのかを後から追えます。Claude Code や Codex にも同じ地図を開かせられるのが、作った一番の理由です。","tracks":["どこまでも広がる方眼のキャンバス","保存するたびに履歴が残る","Claude Code や Codex が同じ地図を編集できる（MCP）","zip で書き出して AI のチャットに渡せる","大事な枝にハイライト"],"shots":["../discography/apps/bonsai-hero-900.jpg","../discography/apps/bonsai-agents-1000.jpg","../discography/apps/bonsai-history-720.jpg"],"video":{"poster":"../discography/video/pv-ja-poster.jpg","av1":"../discography/video/pv-ja-intro-av1.mp4","h264":"../discography/video/pv-ja-720.mp4"}},{"cat":"FT-008","name":"Deskmote","format":"7\"","platform":"iPhone・iPad","year":"2026","status":"Coming soon","color":"#3E6FE0","icon":"../discography/apps/deskmote-icon.png","link":"https://frac-tart.github.io/deskmote/","tagline":"遅い回線でも、自宅の Mac をすばやく操作。","about":"外出先の遅い回線でも待たされないように、映像と操作の送り方を作り直しました。回線の速さを測り続け、すぐ送りきれる大きさまで映像を圧縮します。一部のデータが届かなくても iPhone で復元し、クリックや文字入力は映像を待たずに Mac へ届きます。iPhone を縦に持ち、上に映る Mac の画面を、下のトラックパッドで操作します。Mac には無料の Deskmote Host を入れて使います。","tracks":["回線の速さに合わせて映像を圧縮","届かなかったデータを iPhone で復元（FEC）","操作を映像と別に送信（UDP）","ポインタがボタンに吸い付く","Tailscale 内蔵"],"shots":["../discography/apps/deskmote-01.jpg","../discography/apps/deskmote-02.jpg","../discography/apps/deskmote-03.jpg","../discography/apps/deskmote-ipad-control.jpg","../discography/apps/deskmote-ipad-keyboard.jpg"],"devices":[["iPhone",0],["iPad",3]],"video":{"poster":"../discography/video/deskmote-poster.jpg","av1":"../discography/video/deskmote-ja-av1.mp4","h264":"../discography/video/deskmote-ja-720.mp4"},"highlight":{"title":"1Mbps の回線での映像の遅れ","before":["改善前","7.6秒"],"after":["現在","0.11秒"],"note":"改善前の Deskmote との比較（中央値）。1Mbps・損失2%の回線を再現した自社測定で、iPhone の表示時間を除く。"},"linkLabel":"Get Deskmote Host for Mac","support":"https://frac-tart.github.io/deskmote/support.html","source":"https://github.com/Frac-tart/deskmote"},{"cat":"FT-007","name":"MyNAS","format":"7\"","platform":"iPhone・iPad・Mac","year":"2026","status":"Out now","color":"#1F5FA8","icon":"../discography/apps/mynas-icon.png","link":"https://frac-tart.github.io/mynas/","tagline":"NAS の写真を、スワイプで仕分ける。","about":"家の NAS につないで、写真を1枚ずつめくりながら残すか消すかを決めるアプリです。右へスワイプすると残り、左へスワイプすると削除の候補に入ります。最後に一覧で確かめるまで、写真は消えません。外出先からは Tailscale でつながります。","tracks":["右で残す、左で削除の候補に","同じ名前の RAW もまとめて仕分け","外出先からも Tailscale で接続","途中で止まった転送は続きから","Mac 版では Claude Code や Codex に整理を頼める（MCP）"],"shots":["../discography/apps/mynas-01.jpg","../discography/apps/mynas-02.jpg","../discography/apps/mynas-03.jpg","../discography/apps/mynas-ipad-photos.jpg","../discography/apps/mynas-ipad-cull.jpg","../discography/apps/mynas-ipad-review.jpg","../discography/apps/mynas-mac-photos.jpg","../discography/apps/mynas-mac-viewer.jpg","../discography/apps/mynas-mac-ai.jpg"],"appStore":"https://apps.apple.com/app/id6850554796","devices":[["iPhone",0],["iPad",3],["Mac",6]],"linkLabel":"Get it for Mac"},{"cat":"FT-006","name":"Lilt","format":"7\"","platform":"iPhone・Web","year":"2026","status":"Out now","color":"#F28C28","icon":"../discography/apps/lilt-icon.png","link":"https://lilt-loop.com/","linkLabel":"Open in browser","tagline":"難しいところだけ、ゆっくり、何度でも。","about":"曲を耳で覚えるためのアプリです。覚えたいフレーズの始まりと終わりを決めて、速度を落として繰り返し聴きます。音の高さは変わりません。名前は、アイルランドで旋律を口で歌い継ぐ lilting から取りました。","tracks":["0.01秒単位で決める A–B ループ","音の高さを変えずに速度を変更","Apple Music、YouTube、ファイル、写真に対応","繰り返しの前に少し間を空ける"],"shots":["../discography/apps/lilt-01.jpg","../discography/apps/lilt-02.jpg","../discography/apps/lilt-03.jpg"],"appStore":"https://apps.apple.com/app/id6850059095","support":"https://frac-tart.github.io/lilt/"},{"cat":"FT-003","name":"enDever","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#FFA645","icon":"../discography/apps/endever-icon.png","link":null,"tagline":"自分用の Web アプリを、公開しないまま iPhone で。","about":"Mac で作った小さな Web アプリがいくつもあって、iPhone で開きたいだけなのにサーバーを借りて公開するのは大げさだと思っていました。enDever は GitHub の Private リポジトリから取ってきて、iPhone の中だけで動かします。一度取り込めば圏外でも使えます。","tracks":["Private リポジトリから取り込む","一度取り込めば圏外でも動く","Mac で直したら更新を押すだけ","データはアプリごとに別々","GitHub に置けない API キーはこちらで持つ"],"shots":["../discography/apps/endever-ja-01.jpg","../discography/apps/endever-ja-02.jpg","../discography/apps/endever-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6845114798","support":"https://frac-tart.github.io/endever/"},{"cat":"FT-005","name":"Stiv","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#1F5FD1","icon":"../discography/apps/stiv-icon.png","link":null,"tagline":"撮って、しゃべって、あとで探せる。","about":"前に出していたアプリを、名前から作り直しました。メモを打つのが面倒なときは、動画で撮って話しておくだけ。話した内容が文字になって要約も付くので、あとから言葉や場所、日付で探せます。","tracks":["撮って話せば、それがメモ","話した言葉を文字にして要約","言葉や場所、日付で探す","撮った場所を地図で見返す","タグで分ける"],"shots":["../discography/apps/stiv-ja-01.jpg","../discography/apps/stiv-ja-02.jpg","../discography/apps/stiv-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844554364","support":"https://frac-tart.github.io/stiv/"},{"cat":"FT-004","name":"VRMocap","format":"7\"","platform":"iPhone","year":"2026","status":"Out now","color":"#9B5CF0","icon":"../discography/apps/vrmocap-icon.png","link":null,"tagline":"踊っている動画を、VRM に踊らせる。","about":"Mac mini で自分の VRM を踊らせたことがあって、それを iPhone だけでやりたくて作りました。動画を選ぶと、体と指と表情を端末の中で読み取って、アバターに同じ動きをさせます。動画はどこにも送りません。","tracks":["体と指と表情を iPhone の中で読み取る","VRM 0.x と 1.0 のどちらでも","元の動画と並べて見比べる","元の音声ごと書き出す"],"shots":["../discography/apps/vrmocap-ja-01.jpg","../discography/apps/vrmocap-ja-02.jpg","../discography/apps/vrmocap-ja-03.jpg"],"appStore":"https://apps.apple.com/app/id6844309226","support":"https://frac-tart.github.io/vrmocap/"},{"cat":"FT-002","name":"MealLens","format":"7\"","platform":"iPhone","year":"2026","status":"Coming soon","color":"#14C39A","icon":"../discography/apps/meallens-icon.png","link":null,"tagline":"撮るだけで、だいたいのカロリー。","about":"食事の写真を撮ると、料理ごとの量と栄養素を AI が見積もります。ずれていたら直してから記録。こちらでサーバーは持っていないので、AI は Anthropic や OpenAI、Gemini から自分のキーで選んでもらう形にしました。写真は選んだ AI の会社へ直接送られます。","tracks":["写真1枚から料理ごとに推定","保存する前にその場で直せる","1日の目標まであとどれくらいか","ヘルスケアに書き込み、歩数や体重を読み込む","AI は自分のキーで選ぶ"],"shots":["../discography/apps/meallens-ja-01.jpg","../discography/apps/meallens-ja-02.jpg","../discography/apps/meallens-ja-03.jpg"],"support":"https://frac-tart.github.io/meallens/"}],"backgrounds":{"hero":{"src":"../discography/bg/hero.jpg"},"ft-001":{"src":"../discography/bg/bonsai.jpg"},"ft-008":{"src":"../discography/bg/vrmocap.jpg"},"ft-007":{"src":"../discography/bg/meallens.jpg"},"ft-006":{"src":"../discography/bg/bonsai.jpg"},"ft-003":{"src":"../discography/bg/endever.jpg"},"ft-005":{"src":"../discography/bg/stiv.jpg"},"ft-004":{"src":"../discography/bg/vrmocap.jpg"},"ft-002":{"src":"../discography/bg/meallens.jpg"},"outro":{"src":"../discography/bg/outro.jpg"}}}
   </script>
   <script>
 "use strict";
@@ -829,6 +856,20 @@ function setUpFilm(film, release) {
   }
 }
 
+function setUpHighlight(figure, highlight) {
+  if (!highlight) {
+    figure.remove();
+    return;
+  }
+  figure.querySelector("figcaption").textContent = highlight.title;
+  figure.querySelector("p").textContent = highlight.note;
+  figure.querySelectorAll("dl > div").forEach((pair, index) => {
+    const [label, value] = index ? highlight.after : highlight.before;
+    pair.querySelector("dt").textContent = label;
+    pair.querySelector("dd").textContent = value;
+  });
+}
+
 // Screens for several devices sit in one row that scrolls sideways.
 function setUpDevices(nav, gallery, release) {
   if (!release.devices) {
@@ -880,6 +921,7 @@ function makeNote(release, id) {
   gallery.classList.toggle("gallery-lp", release.format === "LP");
   gallery.append(...release.shots.map((src, index) => makeScreenshot(src, release.name, index)));
 
+  setUpHighlight(note.querySelector(".highlight"), release.highlight);
   setUpFilm(note.querySelector(".film"), release);
   setUpDevices(note.querySelector(".device-nav"), gallery, release);
 
@@ -908,6 +950,9 @@ function makeNote(release, id) {
 
   if (release.support) note.querySelector(".support-link").href = release.support;
   else note.querySelector(".support-line").remove();
+  const source = note.querySelector(".source-link");
+  if (release.source) source.href = release.source;
+  else source?.remove();
 
   return note;
 }
